@@ -1,0 +1,5 @@
+# Virtual environment
+.venv/
+
+# Large Wordlists
+Password_Cracking/wordlists/
